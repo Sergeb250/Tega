@@ -1,0 +1,67 @@
+name: tegamoto
+description: "TegaMoto - Rwanda's on-demand transport and logistics platform"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # UI
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+
+  # Maps & Location
+  google_maps_flutter: ^2.10.0
+  geolocator: ^13.0.2
+  google_sign_in: ^6.2.2
+
+  # Firebase & AI
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  firebase_storage: ^12.0.0
+  firebase_vertexai: ^1.0.0
+  firebase_messaging: ^15.0.0
+
+  # SMS & Payments
+  # Note: AfricasTalking SDK might not be on pub.dev, using placeholder or standard HTTP
+  http: ^1.3.0
+
+  # UI Extras
+  qr_flutter: ^4.1.0
+  fl_chart: ^0.70.2
+  speech_to_text: ^7.0.0
+  connectivity_plus: ^6.1.3
+  image_picker: ^1.1.2
+  lottie: ^3.3.1
+
+  # Utils
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  equatable: ^2.0.7
+  shared_preferences: ^2.5.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true

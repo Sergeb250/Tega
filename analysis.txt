@@ -1,0 +1,24 @@
+﻿Analyzing tegamoto...                                           
+
+warning - The value of the local variable 'authState' isn't used - lib\presentation\auth\otp_screen.dart:107:13 - unused_local_variable
+warning - The value of the local variable 'regState' isn't used - lib\presentation\auth\rider_register_screens.dart:37:11 - unused_local_variable
+
+flutter : 2 issues 
+found. (ran in 11.5s)
+At line:1 char:1
++ flutter analyze 
+--no-fatal-warnings 
+2>&1 | Out-File 
+-FilePath analysi ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : 
+NotSpecified: (2 i    
+ssues found. (ran in 1 
+   1.5s):String) [], 
+Remo    teException
+    + 
+FullyQualifiedErrorI   
+ d : NativeCommandError
+ 

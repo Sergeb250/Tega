@@ -1,0 +1,13 @@
+{
+  "appName": "TegaMoto",
+  "welcome": "Welcome",
+  "phoneNumber": "Phone Number",
+  "getStarted": "Get Started",
+  "verifyPhone": "Verify Phone",
+  "enterOtp": "Enter OTP code",
+  "whereTo": "Where to?",
+  "searching": "Searching for nearby drivers...",
+  "qrPair": "Scan to Ride",
+  "tracking": "Live Tracking",
+  "payment": "Payment"
+}
